@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASHIM | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="route-loader" class="loader-layer">
+        <div class="loader-content">
+            <h1 class="loader-logo">ASHIM.DEV</h1>
+            <div class="loader-bar"><div class="loader-progress"></div></div>
+            <p class="loader-text">LOADING EXPERIENCE</p>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="logo" onclick="scrollToSection('home-section')"><span>ASHIM.DEV</span></div>
+        <ul class="nav-links">
+            <li><a href="#home-section" class="active">HOME</a></li>
+            <li><a href="#about-us" onclick="scrollToSection('about-us')">ABOUT</a></li>
+            <li><a href="#reviews-section" onclick="scrollToSection('reviews-section')">REVIEWS</a></li>
+            <li><a href="#contact-section" onclick="scrollToSection('contact-section')">CONTACT</a></li>
+        </ul>
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+            <span class="theme-icon">☀️</span>
+        </button>
+    </nav>
+
+    <main class="page-stream">
+
+        <section id="home-section" class="hero-frame">
+            <div class="media-container">
+                <video id="hero-video" autoplay muted playsinline>
+    <source src="new.mp4" type="video/mp4">
+</video>
+
+                
+                <div class="media-overlay"></div>
+            </div>
+
+            <div class="hero-split">
+                <div id="hero-dynamic-left" class="hero-left transition-fade">
+                    <div class="emoji-badge">😎👇</div>
+                    <h1 class="hero-title accent-text">Web Designer</h1>
+                </div>
+                <div id="hero-dynamic-right" class="hero-right transition-fade">
+                    <div class="intro-card">
+                        <span class="card-subtitle">— Introduction</span>
+                        <h2>Informatics Students Who Focus On Web Design And Development</h2>
+                        <p>I have a deep interest in web development and design, which motivates me to continuously improve my skills. Committed to lifelong learning.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about-us">
+            <div class="dashboard">
+                
+                <div class="column">
+        <span class="val">Ashim</span>
+                    <div class="profile-row">
+                        <div class="panel avatar-box">
+                            <img class="avatar" src="ashim.jpg" alt="Avatar">
+
+                             
+                        </div>
+                        <div class="panel bio-box">
+                            <div class="node" style="position: static !important; display: flex !important; flex-direction: column !important;">
+       
+    </div>
+
+
+                        </div>
+                    </div>
+
+                    <div class="panel skills">
+                        <div class="hdr">Skills</div>
+                        <div class="item"><div class="title">web development</div><div class="bar-bg"><div class="fill" data-val="90%"></div></div></div>
+                        <div class="item"><div class="title">app development</div><div class="bar-bg"><div class="fill" data-val="70%"></div></div></div>
+                        <div class="item"><div class="title">graphic design</div><div class="bar-bg"><div class="fill" data-val="95%"></div></div></div>
+                        <div class="item"><div class="title">frontend</div><div class="bar-bg"><div class="fill" data-val="85%"></div></div></div>
+                        <div class="item"><div class="title">backend</div><div class="bar-bg"><div class="fill" data-val="75%"></div></div></div>
+                    </div>
+
+                    <div class="panel about">
+                        <div class="hdr">About Me</div>
+                        <p style="margin-top:6px">I am a BCA student with a deep focus on crafting interactive, minimal user interfaces. Expert in combining clean visual aesthetics with high-performance layouts that tell a story.</p>
+                  
+                  <a href="ashimrai.pdf" button class="buttonDownload">About my CV</button>
+        </a>
+    
+                  
+                    </div>
+                
+                </div>
+
+                
+              <div class="viewport" style="display: flex; flex-direction: column; align-items: center;">
+    
+    <div class="pod">
+        <div class="cap"></div>
+        <div class="tube"><div class="laser"></div></div>
+        <img class="hologram" src="hol.png" alt="Hologram">
+        <div class="base"></div>
+    </div>
+    
+    <div class="biometric-vital-terminal">
+        <div class="oscilloscope-screen-display">
+            <svg viewBox="0 0 100 40" class="wave-trace-vector">
+                <path class="ekg-line" fill="none" d="M0,20 L22,20 L25,4 L29,36 L33,14 L37,24 L41,20 L100,20" />
+            </svg>
+        </div>
+        <div class="telemetry-footer-data">
+            <span>SYS_MODE: LIVE</span>
+            <span>CORE: 100%</span>
+        </div>
+        <div class="chassis-mount-stand"></div> 
+    </div>
+
+</div>
+
+
+            </div>
+        </section>
+
+        <section id="reviews-section" class="content-block padding-block">
+            <div class="container">
+                <h1 class="block-heading" style="text-align: center; width: 100%;">Client Feedback</h1>
+                
+                <div class="reviews-slider-container">
+                    <div class="slider-track-indicator"><div class="track-progress"></div></div>
+                    
+                    <div class="reviews-viewport">
+                        <div class="review-hud-card active" data-index="0">
+                            <div class="card-glitch-line"></div>
+                            <span class="quote-bracket">“</span>
+                            <div class="client-graphic">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTm6L3sn-lqNHrUdBLw7UAC3iq4tiUDzv05KA&s" alt="Holographic User Data">
+    </div>
+                            <p class="review-quote">Ashim consistently delivers clean work, writing code that transforms complex interfaces into highly polished responsive layout structures.</p>
+                            <div class="client-meta">
+                                <div class="client-avatar-mini">NR</div>
+                                <div>
+                                    <h4>Naufal Ramadhan</h4>
+                                    <span class="client-role">Frontend Engineer Lead</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="review-hud-card" data-index="1">
+                            <div class="card-glitch-line"></div>
+                            <span class="quote-bracket">“</span>
+                            <div class="client-graphic">
+        <img src="data:image/jpeg;base64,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" alt="Holographic User Data">
+    </div>
+                            <p class="review-quote">His adaptability and communication skills helped our whole team stay productive even during tight project deadlines.</p>
+                            <div class="client-meta">
+                                <div class="client-avatar-mini">KA</div>
+                                <div>
+                                    <h4>Kevin Adrian</h4>
+                                    <span class="client-role">Product Manager</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="review-hud-card" data-index="1">
+                            <div class="card-glitch-line"></div>
+                            <span class="quote-bracket">“</span>
+                            <div class="client-graphic">
+        <img src="him.jpg" alt="Holographic User Data">
+    </div>
+                            <p class="review-quote">Collaborating with Ashim was seamless. He bridges the gap between design and engineering perfectly, turning our static wireframes into pixel-perfect, highly interactive user experiences without cutting any corners.
+PR</p>
+                            <div class="client-meta">
+                                <div class="client-avatar-mini">PR</div>
+                                <div>
+                                    <h4>Prabin rajbansi</h4>
+                                    <span class="client-role">Senior UI/UX Designer</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="slider-controls">
+                        <button class="ctrl-btn prev-btn" aria-label="Previous Review">◀</button>
+                        <div class="slider-dots">
+                            <span class="dot active" data-index="0"></span>
+                            <span class="dot" data-index="1"></span>
+                        </div>
+                        <button class="ctrl-btn next-btn" aria-label="Next Review">▶</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+     <section id="contact-section" class="content-block padding-block">
+            <div class="container">
+                <h1 class="block-heading" style="text-align: center; width: 100%;">Connect Matrix</h1>
+                
+                <div class="contact-grid">
+                    <div class="contact-meta-panel">
+                        <div class="panel info-node">
+                            <span class="lbl">Communication Line</span>
+                            <span class="val">ashimrai828@gmail.com</span>
+                        </div>
+                        <div class="panel info-node">
+                            <span class="lbl">Current Node Location</span>
+                            <span class="val">Nepal</span>
+                        </div>
+                        <div class="panel info-node">
+                            <span class="lbl">Availability Status</span>
+                            <span class="val connection-pulse">Active & Open for Projects</span>
+                        </div>
+                    </div>
+
+                    
+
+                    <div class="panel contact-form-wrapper">
+                        <div class="card-glitch-line"></div>
+                        <form class="contact-sheet" onsubmit="event.preventDefault(); handleFormDispatch(this);">
+                            <div class="input-group">
+                                <input type="text" id="form-name" required placeholder=" ">
+                                <label for="form-name"> (Name)</label>
+                                <div class="input-focus-line"></div>
+                            </div>
+                            
+                            <div class="input-group">
+                                <input type="email" id="form-email" required placeholder=" ">
+                                <label for="form-email">(Email)</label>
+                                <div class="input-focus-line"></div>
+                            </div>
+                            
+                            <div class="input-group">
+                                <textarea id="form-message" rows="4" required placeholder=" "></textarea>
+                                <label for="form-message">(Message)</label>
+                                <div class="input-focus-line"></div>
+                            </div>
+                            
+                            <button type="submit" class="action-btn hud-submit-btn">
+                                <span>Dispatch Transmission</span>
+                                <span class="btn-arrow">⚡</span>
+                            </button>
+
+                            
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="submit-social-row">
+        <a href="https://www.instagram.com/ashimrai_/#" target="_blank" class="social-node" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" class="social-icon"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </a>
+        <a href="https://www.facebook.com/me/" target="_blank" class="social-node" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" class="social-icon"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/yourusername" target="_blank" class="social-node" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" class="social-icon"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+        </a>
+    </div>
+        </section>
+    </main>
+
+    
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashim | Experience Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo" onclick="window.location.href='index.html'">ISSA<span>.DEV</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html#home-section">HOME</a></li>
+            <li><a href="index.html#about-section">ABOUT</a></li>
+            <li><a href="index.html#reviews-section">REVIEWS</a></li>
+            <li><a href="index.html#contact-section">CONTACT</a></li>
+        </ul>
+    </nav>
+
+    <main class="page-stream">
+
+        <div id="homePage" class="app-page active-view">
+            
+            <section class="content-block center-block">
+                <div class="journey-landing-inner">
+                    <h1 class="journey-main-title">PORTFOLIO JOURNEY.</h1>
+                    <p class="journey-main-subtitle">A deeper look into my technical abilities, organizational journey, and selected projects that shaped my growth as a developer and designer.</p>
+                    <div class="mouse-scroll-indicator">
+                        <div class="mouse-wheel"></div>
+                        <span>Scroll Down to Discover</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-block padding-block">
+                <div class="container">
+                    <h2 class="block-pretitle">01 / HISTORY TIMELINE</h2>
+                    <div class="timeline-tree">
+                        <div class="timeline-node">
+                            <div class="node-meta">EXPERIENCE / 2023</div>
+                            <div class="node-body">
+                                <h3>Started Exploring Web Development</h3>
+                                <span class="badge">Personal Learning Journey</span>
+                                <p>I began learning how websites work, from structure and styling to basic interaction and interface design.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-node">
+                            <div class="node-meta">EXPERIENCE / 2024</div>
+                            <div class="node-body">
+                                <h3>Built Personal & Collaborative Projects</h3>
+                                <span class="badge">Campus & Freelance Work</span>
+                                <p>I worked on projects involving frontend, backend, UI design, and team-based development workflows.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-block padding-block">
+                <div class="container">
+                    <h2 class="block-pretitle">02 / CONNECTED SKILLS MAP</h2>
+                    <div class="skill-map-container">
+    <svg class="connection-layer" viewBox="0 0 800 400">
+        <defs>
+            <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+                <polygon points="0 0, 10 3.5, 0 7" fill="#00a8ff" />
+            </marker>
+        </defs>
+        <path class="line" d="M 400 200 Q 200 100, 120 120" marker-end="url(#arrowhead)" />
+        <path class="line" d="M 400 200 Q 250 300, 270 320" marker-end="url(#arrowhead)" />
+        <path class="line" d="M 400 200 Q 600 100, 680 120" marker-end="url(#arrowhead)" />
+        <path class="line" d="M 400 200 Q 550 300, 480 320" marker-end="url(#arrowhead)" />
+    </svg>
+
+   <div class="node hub" style="top: 170px; left: 370px;">
+
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-iuImJCf8W7e59zWt-NvdoFFIiE3xoocq3g&s" alt="Hub">
+    </div>
+    <div class="node" style="top: 100px; left: 100px;">
+        <img src="https://cdn-icons-png.flaticon.com/128/732/732212.png" alt="HTML">
+    </div>
+    <div class="node" style="top: 300px; left: 250px;">
+        <img src="https://cdn-icons-png.flaticon.com/128/732/732190.png" alt="CSS">
+    </div>
+    <div class="node" style="top: 100px; left: 650px;">
+        <img src="https://cdn-icons-png.flaticon.com/128/1183/1183672.png" alt="React">
+    </div>
+    <div class="node" style="top: 300px; left: 450px;">
+        <img src="https://cdn-icons-png.flaticon.com/128/5968/5968292.png" alt="JS">
+    </div>
+</div>
+</div>
+            </section>
+
+            <section class="content-block padding-block">
+                <div class="container">
+                    <h2 class="block-pretitle">03 / PROJECT DISPLAY</h2>
+                    <h1 class="gallery-main-heading">PROJECT GALLERY</h1>
+                    
+                    <div class="gallery-layout">
+                        <div class="project-brick" onclick="openShowcaseModal(0)">
+                            <div class="brick-image-frame">
+                                <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=800&q=80" alt="Portfolio Preview">
+                            </div>
+                            <div class="brick-content">
+                                <span class="brick-num">01 / FRONTEND DESIGN</span>
+                                <h3>Cinematic Portfolio Website</h3>
+                                <p>A cinematic personal portfolio website with smooth layouts and modern aesthetics.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="project-brick" onclick="openShowcaseModal(1)">
+                            <div class="brick-image-frame">
+                                <img src="work.jpeg" alt="LayarKlik Preview">
+                            </div>
+                            <div class="brick-content">
+                                <span class="brick-num">02 / WEB APP</span>
+                                <h3>Internship Experience</h3>
+                                <p>During my internship, I gained practical experience in web development.</p>
+                                
+                            </div>
+                        </div>
+                        
+                        <div class="project-brick" onclick="openShowcaseModal(2)">
+    <div class="brick-image-frame">
+        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80" alt="New Project Preview">
+    </div>
+    <div class="brick-content">
+        <span class="brick-num">03 / Rai Fancy Store</span>
+        <h3>Project Title Name</h3>
+        <p>A brief description of your third project goes here to explain what it does but working.</p>
+    </div>
+</div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div id="detailsPage" class="app-page">
+            <div class="container">
+                <button class="return-btn" onclick="navigateToHomeGrid()">← BACK_TO_MAIN_GRID</button>
+
+                <div class="workspace-grid">
+                    <div id="imagesStack" class="images-gallery-stack"></div>
+
+                    <div class="specs-sidebar-panel">
+                        <h1 id="projectTitle" class="spec-title">Project Title</h1>
+
+                        <p id="projectDesc" class="spec-desc"></p>
+
+
+                        <div class="data-row">
+                            <span class="data-lbl">Core Architecture Matrix</span>
+                            <span id="projectTech" class="data-val text-accent">Loading...</span>
+                        </div>
+                        <div class="data-row">
+                            <span class="data-lbl">Deployment State</span>
+                            <span class="data-val text-accent">Active</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div id="globalShowcaseModal" class="hud-modal-overlay" onclick="closeModalOnBackground(event)">
+        <div class="hud-modal-container">
+            <div class="card-glitch-line"></div>
+            <button class="modal-close-trigger" onclick="closeShowcaseModal()">×</button>
+            
+            <div class="modal-showcase-grid">
+                <div class="modal-visual-catalog">
+                    <img id="modalImg" src="" alt="Project Preview">
+                </div>
+                
+                <div class="modal-text-manifest">
+                    <h2 id="modalTitle" class="modal-project-title">Project Title</h2>
+                    <p id="modalDesc" class="modal-project-desc"></p>
+                    
+                    <div class="modal-action-row">
+                        <button class="view-project-btn" onclick="goToDedicatedProjectPage()">View Project</button>
+                        <button class="next-project-trigger" onclick="loadNextProjectNode()">Next Project →</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+
+    <a href="index.html" class="home-btn">
+    ← Home
+</a>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
